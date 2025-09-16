@@ -1,0 +1,22 @@
+# 環境設定ファイル
+.env
+
+# 出力ファイル
+outputs/
+
+# ログファイル
+*.log
+
+# Python関連
+__pycache__/
+*.py[cod]
+*$py.class
+myvenv/
+
+# IDE関連
+.vscode/
+.idea/
+
+# OS関連
+.DS_Store
+Thumbs.db
